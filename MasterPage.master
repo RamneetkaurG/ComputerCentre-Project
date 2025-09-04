@@ -1,0 +1,129 @@
+﻿<%@ Master Language="VB" CodeFile="MasterPage.master.vb" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Untitled Page</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" media="screen" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    
+         <div id="bg_top">
+        	<div id="wrap_bg">
+        		<div id="wrap">
+	        		<div id="header">
+	        			<div id="menu">
+							<ul>
+								<li class="but1_menu"><a href="Default.aspx">Home</a></li>
+								<li class="but2_menu"><a href="showCourses.aspx">Courses</a></li>
+								<li class="but3_menu"><a href="registerStudent.aspx">Register</a></li>
+								<li class="but4_menu"><a href="login.aspx">Login</a></li>
+								<li class="but5_menu"><a href="Contact.aspx">Contact Us</a></li>
+							</ul>
+						</div>
+						<div id="logo">
+							<h1><a href="#">Computer Center Management</a></h1>
+	                		
+						</div>
+						
+						
+	        		</div>
+
+    
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    
+    <div id="right_column">
+							<!-- Start right news box -->
+							<div class="right_news_box">
+								<div class="right_news_top"></div>
+								<div class="right_news_bg">
+									<h2>Courses</h2>
+									<ul class="ls2" id="lstCourse" runat="server">
+										
+									</ul>
+									<div class="clear"></div>
+								</div>
+								<div class="right_news_bot"></div>
+							</div>
+							<!-- End right news box -->
+							
+							<!-- Start right news box -->
+							<div class="right_news_box">
+								<div class="right_news_top"></div>
+								<div class="right_news_bg">
+									<h2>Main Links</h2>
+									<ul class="ls2">
+										<li><a href="searchStudent.aspx">Student Search</a></li>
+										<li><a href="registerStudent.aspx">Register Student</a></li>
+										<li><a href="addFee.aspx">Add Fee</a></li>
+										<li><a href="delFee.aspx">Fee Info</a></li>
+										<li><a href="addClass.aspx">Add Course</a></li>
+										<li><a href="removeCourse.aspx">Course Info</a></li>
+										<li><a href="ContactDisplay.aspx">Contact Info</a></li>
+									</ul>									
+									<div class="clear"></div>
+								</div>
+								<div class="right_news_bot"></div>
+							</div>
+							<!-- End right news box -->
+							
+							<!-- Start right news box -->
+							
+							<!-- End right news box -->
+						</div>
+						<div class="clear"></div>
+					</div>
+    
+    <div id="footer">
+    
+						<!--footer begins -->
+
+<div class="row-top">
+					<div class="row-padding">
+						<div class="wrapper">
+							<div class="col-1">
+								<h2>Address:</h2>
+								<dl class="address">
+									<dt><span>Country:</span> India</dt>
+									<dd><span>City:</span> Batala</dd>
+									
+									
+								</dl>
+							</div>
+							<div class="col-2">
+								<h2>Follow Us:</h2>
+								<ul class="list-services">
+									<li class="item-1"><a href="#">Facebook</a></li>
+									<li class="item-2"><a href="#">Twitter</a></li>
+									<li class="item-3"><a href="#">LinkedIn</a></li>
+								</ul>
+							</div>
+							
+							<div class="col-4">
+								<div class="indent3">
+									<strong class="footer-logo">Developed By</strong>
+								
+									<strong class="phone">Anmoldeep KAUR and Ramneet KAUR</strong>
+								</div>
+							</div>
+						</div>
+					</div><div class="clear"></div>
+							<div id="footer_bottom">
+								<p>Copyright  2023. <!-- Do not remove -->Designed and Coded by <a href="#">Anmoldeep kaur And Ramneet Kaur</a><!-- end --></p>
+		       					
+							</div>
+						</div>
+					</div>
+					
+				</div>
+        	</div>
+        </div>
+    </form>
+</body>
+</html>
